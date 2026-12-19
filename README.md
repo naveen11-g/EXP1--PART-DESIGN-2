@@ -38,4 +38,4 @@ IMAGE:
 
 FILE:
 
-https://drive.google.com/file/d/10SCc2PIEtZXzuGrV0D8yojYJtGL3CthU/view?usp=drive_link
+https://drive.google.com/file/d/1JgE42R28FHkOlhKE8hctyWQJrSVu3fiE/view?usp=drivesdk
